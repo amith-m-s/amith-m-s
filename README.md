@@ -14,8 +14,7 @@ Final-year B.Tech student at Rajagiri School of Engineering & Technology buildin
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=amith-m-s&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amith-m-s&layout=compact&hide_border=true" alt="Most used languages" />
+
 <img src="https://streak-stats.demolab.com/?user=amith-m-s&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
